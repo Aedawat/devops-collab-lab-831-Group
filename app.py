@@ -4,5 +4,8 @@ VERSION = '1.0.0'
 def get_welcome_message():
     return "Welcome to our team project!"
 
-def __name__ == "__main__":
-print(f"{APP_NAME} - Version{VERSION}")
+def auth_user():
+    return "Authentication"
+
+
+
