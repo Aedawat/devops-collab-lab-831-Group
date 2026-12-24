@@ -7,5 +7,6 @@ def get_welcome_message():
 def auth_user():
     return "Authentication"
 
-
+if __name__ == "__main__":
+    print(f"{APP_NAME} - Version {VERSION}")
 
