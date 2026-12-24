@@ -5,7 +5,7 @@ def get_welcome_message():
     return "Welcome to our team project!"
     
 def hello_world():
-    return "Hello, World! From student A"
+    return "Hello, World! From student A!"
 
 def __name__ == "__main__":
     print(f"{APP_NAME} - Version {VERSION}")
