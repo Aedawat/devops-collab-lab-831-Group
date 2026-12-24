@@ -5,7 +5,7 @@ def get_welcome_message():
     return "Welcome to our team project!"
 
 def auth_user():
-    return "Authentication"
+    return "Authentication successful!"
 
 def __name__ == "__main__":
     print(f"{APP_NAME} - Version {VERSION}")
